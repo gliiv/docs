@@ -9,6 +9,39 @@ keywords:
   - "SMS platform new features"
 ---
 
+<Update label="4 December 2026" description="v1.1.1">
+  ## New
+
+  - **Low balance alerts.** Set a balance threshold for your senders in **Settings → Preferences**, under **Senders**. When a sender's balance drops below it, we email you so you can top up before sending stops.
+  - **Delivery overview chart.** The dashboard now has a chart of successful and failed messages over time. Hover over a bar to see exact counts, and pick a time range: Today, Current week, Current month or Current year.
+    <Frame>
+      <img
+        src="/images/changelog/delivery-overview-chart.png"
+        alt="Delivery overview chart on the dashboard, showing successful and failed messages by hour"
+      />
+    </Frame>
+  - **Gliiv Slack community.** Join our new Slack community to share ideas, ask questions and talk with other Gliiv users. The invite link is on the [Contact us](https://www.gliiv.com/contact) page.
+
+  ## Improved
+
+  - **Active sessions.** Your active sessions are now shown in a table, which is easier to scan and manage.
+  - **Dialogs.** All dialogs now share the same layout.
+  - **Steppers.** Steppers have a new design that fits inside dialogs and adapts to any screen size.
+  - **Verification codes.** The code input is easier to type and paste into.
+  - **Button labels.** Buttons now use short, direct labels, such as "Ban" instead of "Ban User".
+  - **Email wording.** Emails now use singular or plural correctly for the number shown, such as "1 recipient" or "5 recipients".
+  - **Rate limits.** The app and the API now share one limit of 100 requests per minute. Requests over the limit return `429 Too Many Requests`. They aren't processed and don't use credits. Wait for the number of seconds in the `Retry-After` header before trying again. See [Rate limits](/rate-limits) for headers and tips on staying under the limit.
+
+  ## Fixed
+
+  - **Scheduled campaign notifications.** Email and in-app notifications for scheduled campaigns now show the real number of recipients instead of 0.
+  - **Failed campaign notifications.** You are now notified when a campaign fails.
+  - **Password change emails.** The email confirming a password change is sent again. A date formatting issue was stopping it.
+  - **Sign-in redirects.** If you were sent to sign in from another page, you're now taken back to that page after signing in with email and password, Google or GitHub. Before, you weren't taken back.
+  - The closing animation on error messages no longer glitches.
+  - "Last used" badges on the sign-in page now have the same corner radius as the rest of the app, and unread notifications show a pointer cursor like all other notifications.
+</Update>
+
 <Update label="15 November 2026" description="Dashboard and API documentation">
   ## New
 
@@ -26,7 +59,7 @@ keywords:
   - The Quickstart example used the wrong field name for recipients. The correct field is `phoneNumbers`.
 </Update>
 
-<Update label="November 2026" description="v1.1.0">
+<Update label="15 November 2026" description="v1.1.0">
   ## New
 
   - **Linked accounts.** See which Google and GitHub accounts are connected to your profile in **Profile → Settings**.
