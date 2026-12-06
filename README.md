@@ -1,55 +1,54 @@
-# Mintlify Starter Kit
+# Gliiv Documentation
 
-Use the starter kit to get your docs deployed and ready to customize.
+**Hello, Again.**
+Bulk SMS for everyone in Rwanda.
 
-Click the green **Use this template** button at the top of this repo to copy the Mintlify starter kit. The starter kit contains examples with
+This repository holds the source of the Gliiv documentation, live at **[gliiv.com/docs](https://www.gliiv.com/docs)**. Gliiv helps businesses, organizations and schools reach customers, members, students and whole communities across Rwanda in seconds, from the dashboard or through the developer API.
 
-- Guide pages
-- Navigation
-- Customizations
-- API reference pages
-- Use of popular components
+> This repository is maintained by the Gliiv team only.
 
-**[Follow the full quickstart guide](https://starter.mintlify.com/quickstart)**
+## What's in here
 
-## AI-assisted writing
+- **Guides** – getting started, sending campaigns, scheduling and personalized messages
+- **API reference** – [authentication](https://www.gliiv.com/docs/authentication), endpoints, errors and [rate limits](https://www.gliiv.com/docs/rate-limits)
+- **Changelog** – what changed in each Gliiv release ([gliiv.com/docs/changelog](https://www.gliiv.com/docs/changelog))
 
-Set up your AI coding tool to work with Mintlify:
+Pages and navigation are set in `docs.json`. Images live in `images/`.
+
+## Run the docs locally
+
+The docs are built with [Mintlify](https://mintlify.com). Install the [Mintlify CLI](https://www.npmjs.com/package/mint):
 
 ```bash
-npx skills add https://mintlify.com/docs
-```
-
-This command installs Mintlify's documentation skill for your configured AI tools like Claude Code, Cursor, Windsurf, and others. The skill includes component reference, writing standards, and workflow guidance.
-
-See the [AI tools guides](/ai-tools) for tool-specific setup.
-
-## Development
-
-Install the [Mintlify CLI](https://www.npmjs.com/package/mint) to preview your documentation changes locally. To install, use the following command:
-
-```
 npm i -g mint
 ```
 
-Run the following command at the root of your documentation, where your `docs.json` is located:
+Then run this from the root of the repo, where `docs.json` is:
 
-```
+```bash
 mint dev
 ```
 
-View your local preview at `http://localhost:3000`.
+Open `http://localhost:3000` to preview your changes.
 
-## Publishing changes
+## Publishing
 
-Install our GitHub app from your [dashboard](https://dashboard.mintlify.com/settings/organization/github-app) to propagate changes from your repo to your deployment. Changes are deployed to production automatically after pushing to the default branch.
+Changes pushed to the default branch go live at [gliiv.com/docs](https://www.gliiv.com/docs) automatically through the Mintlify GitHub app.
 
-## Need help?
+## Troubleshooting
 
-### Troubleshooting
+- **The local preview won't start:** run `mint update` to get the latest CLI.
+- **A page shows a 404:** make sure you're running `mint dev` from the folder that holds `docs.json`, and that the page is listed in it.
+- **A page doesn't show in the sidebar:** add it to the navigation in `docs.json`.
 
-- If your dev environment isn't running: Run `mint update` to ensure you have the most recent version of the CLI.
-- If a page loads as a 404: Make sure you are running in a folder with a valid `docs.json`.
+## Links
 
-### Resources
-- [Mintlify documentation](https://mintlify.com/docs)
+- [Gliiv](https://www.gliiv.com/)
+- [Documentation](https://www.gliiv.com/docs)
+- [Changelog](https://www.gliiv.com/docs/changelog)
+- [System status](https://status.gliiv.com/)
+- [Contact us](https://www.gliiv.com/contact)
+
+---
+
+© Gliiv. All rights reserved.
