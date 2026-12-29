@@ -1,3 +1,32 @@
 .not-found-recommended-pages-list {
   display: none;
 }
+/* Match Gliiv app: 0.2rem radius everywhere */
+:root {
+  --gliiv-radius: 0.2rem;
+}
+
+[class*="rounded-"],
+[class*="rounded-"]::before,
+[class*="rounded-"]::after,
+button,
+input,
+textarea,
+select,
+pre,
+code,
+kbd,
+img,
+table,
+[role="dialog"],
+[role="menu"],
+[role="tooltip"],
+[data-radix-popper-content-wrapper] > * {
+  border-radius: var(--gliiv-radius) !important;
+}
+
+/* Keep avatars / pills that must stay circular */
+.rounded-full,
+[class*="rounded-full"] {
+  border-radius: 9999px !important;
+}
