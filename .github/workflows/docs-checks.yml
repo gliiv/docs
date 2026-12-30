@@ -1,0 +1,23 @@
+name: Docs checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Check formatting
+        run: npx prettier --check "*.{css,json}"
+      - name: Validate build
+        run: npx mint validate
+      - name: Check broken links
+        run: npx mint broken-links

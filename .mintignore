@@ -5,3 +5,12 @@
 # Draft content
 drafts/
 *.draft.mdx
+
+# Tooling (not documentation)
+package.json
+package-lock.json
+node_modules/
+.husky/
+lint-staged.config.mjs
+.prettierrc
+.prettierignore

@@ -1,0 +1,28 @@
+{
+  "name": "gliiv-docs",
+  "version": "1.0.0",
+  "description": "Gliiv documentation",
+  "scripts": {
+    "prepare": "husky",
+    "dev": "mint dev",
+    "format": "mint format",
+    "validate": "mint validate",
+    "broken-links": "mint broken-links"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gliiv/docs.git"
+  },
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/gliiv/docs/issues"
+  },
+  "homepage": "https://github.com/gliiv/docs#readme",
+  "private": "true",
+  "devDependencies": {
+    "husky": "^9.1.7",
+    "lint-staged": "^17.7.1",
+    "mint": "^4.3.206",
+    "prettier": "^3.10.3"
+  }
+}
