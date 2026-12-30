@@ -82,22 +82,15 @@
         "groups": [
           {
             "group": "Getting Started",
-            "pages": [
-              "index",
-              "quickstart"
-            ]
+            "pages": ["index", "quickstart"]
           },
           {
             "group": "Campaign Management",
-            "pages": [
-              "create-campaign"
-            ]
+            "pages": ["create-campaign"]
           },
           {
             "group": "Updates",
-            "pages": [
-              "changelog"
-            ]
+            "pages": ["changelog"]
           }
         ]
       },
@@ -106,24 +99,15 @@
         "pages": [
           {
             "group": "Overview",
-            "pages": [
-              "authentication",
-              "errors",
-              "rate-limits"
-            ]
+            "pages": ["authentication", "errors", "rate-limits"]
           },
           {
             "group": "Senders",
-            "pages": [
-              "list-senders",
-              "get-sender"
-            ]
+            "pages": ["list-senders", "get-sender"]
           },
           {
             "group": "Messages",
-            "pages": [
-              "send-sms"
-            ]
+            "pages": ["send-sms"]
           }
         ]
       }
